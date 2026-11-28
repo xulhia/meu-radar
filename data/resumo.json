@@ -1,56 +1,74 @@
 {
- "gerado": "2026-11-27T18:52:46.851723+00:00",
+ "gerado": "2026-11-28T17:32:50.752602+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   556
+   353
   ],
   [
    "STF e Justiça",
-   220
+   151
   ],
   [
    "Congresso",
-   177
+   128
   ],
   [
    "Democracia",
-   156
+   115
   ],
   [
    "Trabalho",
-   117
+   89
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Exposição imersiva Van Gogh & Impressionistas chega ao RioMar Aracaju em 8 de janeiro"
+   "titulo": "JUÍZA USA TESE DE MORAES SOBRE 8 DE JANEIRO E CONDENA 12 TORCEDORES A 98 ANOS DE PRISÃO NO CEARÁ"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Juíza usa tese de Moraes no 8 de Janeiro para condenar 12 torcedores a 98 anos de prisão"
+   "titulo": "Juíza aplica tese de Moraes sobre o 8 de Janeiro e condena torcedores a 98 anos"
   },
   {
    "palavra": "Assembleia Legislativa do Ceará",
-   "titulo": "Em homenagem ao Cerimonial da Assembleia Legislativa do Ceará"
+   "titulo": "“Em homenagem ao Cerimonial da Assembleia Legislativa do Ceará” – Por Barros Alves"
   },
   {
    "palavra": "anistia",
-   "titulo": "Bruno Reis diz que Câmara votará anistia de dívidas de blocos afro em 9 de novembro"
+   "titulo": "Angra concede anistia de 100% em juros e multas do IPTU"
   },
   {
    "palavra": "anistia",
-   "titulo": "TCU dá mais seis meses para que UFMG e governo federal decidam futuro do Memorial da Anistia em BH"
+   "titulo": "Governo Lula aceitou acordo que pode anistiar 99 cursos de Medicina com mau desempenho"
   },
   {
-   "palavra": "golpe",
-   "titulo": "\"Golpe\", diz Acrimat sobre demarcação do território de Raoni assinada por Lula | HiperNotícias - Você bem informado"
+   "palavra": "anistia",
+   "titulo": "Sintsep-PA requer ao INSS revisão dos registros funcionais de trabalhadores anistiados"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [],
  "projetos_novos": [
+  {
+   "titulo": "PL 6003/2026",
+   "termos": [
+    "indigena"
+   ]
+  },
+  {
+   "titulo": "PL 6001/2026",
+   "termos": [
+    "indigena"
+   ]
+  },
+  {
+   "titulo": "PL 5999/2026",
+   "termos": [
+    "indigena"
+   ]
+  },
   {
    "titulo": "PL 5995/2026",
    "termos": [
@@ -68,27 +86,9 @@
    "termos": [
     "ceara"
    ]
-  },
-  {
-   "titulo": "PDL 1274/2026",
-   "termos": [
-    "ceara"
-   ]
-  },
-  {
-   "titulo": "PDL 1256/2026",
-   "termos": [
-    "trabalhador"
-   ]
-  },
-  {
-   "titulo": "PL 5983/2026",
-   "termos": [
-    "trabalhador"
-   ]
   }
  ],
- "discursos": 6,
+ "discursos": 5,
  "dolar": 5.543,
  "selic": 13.75
 }
