@@ -1,51 +1,51 @@
 {
- "gerado": "2026-11-28T17:32:50.752602+00:00",
+ "gerado": "2026-11-29T17:41:48.896088+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   353
-  ],
-  [
-   "STF e Justiça",
-   151
-  ],
-  [
-   "Congresso",
-   128
+   286
   ],
   [
    "Democracia",
-   115
+   148
   ],
   [
-   "Trabalho",
-   89
+   "STF e Justiça",
+   116
+  ],
+  [
+   "Congresso",
+   99
+  ],
+  [
+   "Eleições",
+   43
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "JUÍZA USA TESE DE MORAES SOBRE 8 DE JANEIRO E CONDENA 12 TORCEDORES A 98 ANOS DE PRISÃO NO CEARÁ"
+   "titulo": "Brasileiro condenado pelos atos de 8 de janeiro morre na Argentina após reencontro com a família"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Juíza aplica tese de Moraes sobre o 8 de Janeiro e condena torcedores a 98 anos"
+   "titulo": "Condenado pelos atos de 8 de janeiro morre de infarto na Argentina durante reencontro com a família"
   },
   {
-   "palavra": "Assembleia Legislativa do Ceará",
-   "titulo": "“Em homenagem ao Cerimonial da Assembleia Legislativa do Ceará” – Por Barros Alves"
+   "palavra": "8 de janeiro",
+   "titulo": "Condenado pelos atos de 8 de janeiro morre na Argentina após rever esposa e filhas"
   },
   {
-   "palavra": "anistia",
-   "titulo": "Angra concede anistia de 100% em juros e multas do IPTU"
+   "palavra": "8 de janeiro",
+   "titulo": "Decisão do STF pode reduzir penas de 455 condenados pelo 8 de Janeiro"
   },
   {
-   "palavra": "anistia",
-   "titulo": "Governo Lula aceitou acordo que pode anistiar 99 cursos de Medicina com mau desempenho"
+   "palavra": "8 de janeiro",
+   "titulo": "Lei da Dosimetria pode beneficiar 455 condenados pela trama golpista e pelo 8 de janeiro"
   },
   {
-   "palavra": "anistia",
-   "titulo": "Sintsep-PA requer ao INSS revisão dos registros funcionais de trabalhadores anistiados"
+   "palavra": "8 de janeiro",
+   "titulo": "Lei da Dosimetria pode beneficiar ao menos 455 condenados pelo 8 de janeiro"
   }
  ],
  "prazos_7_dias": [],
@@ -88,7 +88,7 @@
    ]
   }
  ],
- "discursos": 5,
+ "discursos": 0,
  "dolar": 5.543,
  "selic": 13.75
 }
