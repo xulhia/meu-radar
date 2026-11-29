@@ -1,47 +1,47 @@
 {
- "atualizado": "2026-11-28T21:01:22.873786+00:00",
- "novas": 268,
+ "atualizado": "2026-11-29T02:14:27.161567+00:00",
+ "novas": 466,
  "buscas": [
   {
    "busca": "Política nacional",
    "ok": true,
-   "itens": 29,
-   "segundos": 0.4
+   "itens": 58,
+   "segundos": 0.5
   },
   {
    "busca": "Câmara dos Deputados",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Senado",
    "ok": true,
-   "itens": 100,
-   "segundos": 0.5
+   "itens": 79,
+   "segundos": 0.4
   },
   {
    "busca": "STF",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Governo federal",
    "ok": true,
    "itens": 100,
-   "segundos": 0.7
+   "segundos": 0.4
   },
   {
    "busca": "Ceará",
    "ok": true,
-   "itens": 25,
-   "segundos": 0.3
+   "itens": 55,
+   "segundos": 0.4
   },
   {
    "busca": "Fortaleza",
    "ok": true,
-   "itens": 56,
+   "itens": 59,
    "segundos": 0.4
   },
   {
@@ -60,18 +60,19 @@
    "busca": "Trabalho",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: g1",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Folha de S.Paulo",
-   "ok": false,
-   "erro": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "itens": 100,
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Estadão",
@@ -83,12 +84,13 @@
    "busca": "Fonte: O Globo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: CNN Brasil",
-   "ok": false,
-   "erro": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "itens": 100,
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Poder360",
@@ -99,20 +101,20 @@
   {
    "busca": "Fonte: Metrópoles",
    "ok": true,
-   "itens": 99,
-   "segundos": 0.5
+   "itens": 100,
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Agência Brasil",
    "ok": true,
-   "itens": 100,
-   "segundos": 0.5
+   "itens": 85,
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Agência Câmara",
    "ok": true,
-   "itens": 100,
-   "segundos": 0.4
+   "itens": 98,
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Agência Senado",
@@ -124,7 +126,7 @@
    "busca": "Fonte: O Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.6
   },
   {
    "busca": "Fonte: Diário do Nordeste",
@@ -134,41 +136,44 @@
   },
   {
    "busca": "Fonte: CartaCapital",
-   "ok": false,
-   "erro": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "itens": 100,
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Brasil de Fato",
-   "ok": false,
-   "erro": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "itens": 82,
+   "segundos": 0.3
   },
   {
    "busca": "Fonte: Revista Fórum",
-   "ok": false,
-   "erro": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "itens": 100,
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Revista Oeste",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Gazeta do Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Jovem Pan",
    "ok": true,
-   "itens": 93,
+   "itens": 85,
    "segundos": 0.4
   },
   {
    "busca": "Fonte: Aos Fatos",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "segundos": 0.2
   },
   {
@@ -181,19 +186,19 @@
    "busca": "Feed: Agência Brasil",
    "ok": true,
    "itens": 10,
-   "segundos": 0.7
+   "segundos": 0.8
   },
   {
    "busca": "Feed: Agência Câmara",
    "ok": true,
    "itens": 20,
-   "segundos": 1.2
+   "segundos": 1.0
   },
   {
    "busca": "Feed: Agência Senado",
    "ok": true,
    "itens": 15,
-   "segundos": 1.6
+   "segundos": 1.3
   }
  ]
 }
