@@ -1,43 +1,31 @@
 {
- "gerado": "2026-11-29T17:41:48.896088+00:00",
+ "gerado": "2026-11-30T22:23:17.169653+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   286
-  ],
-  [
-   "Democracia",
-   148
-  ],
-  [
-   "STF e Justiça",
-   116
+   456
   ],
   [
    "Congresso",
-   99
+   312
   ],
   [
-   "Eleições",
-   43
+   "STF e Justiça",
+   216
+  ],
+  [
+   "Democracia",
+   164
+  ],
+  [
+   "Ceará",
+   116
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Brasileiro condenado pelos atos de 8 de janeiro morre na Argentina após reencontro com a família"
-  },
-  {
-   "palavra": "8 de janeiro",
-   "titulo": "Condenado pelos atos de 8 de janeiro morre de infarto na Argentina durante reencontro com a família"
-  },
-  {
-   "palavra": "8 de janeiro",
-   "titulo": "Condenado pelos atos de 8 de janeiro morre na Argentina após rever esposa e filhas"
-  },
-  {
-   "palavra": "8 de janeiro",
-   "titulo": "Decisão do STF pode reduzir penas de 455 condenados pelo 8 de Janeiro"
+   "titulo": "BOLSONARO PODE SER BENEFICIADO: STF COMEÇA A JULGAR LEI QUE REDUZ PENAS DOS CONDENADOS PELO 8 DE JANEIRO"
   },
   {
    "palavra": "8 de janeiro",
@@ -45,12 +33,30 @@
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Lei da Dosimetria pode beneficiar ao menos 455 condenados pelo 8 de janeiro"
+   "titulo": "Lei da Dosimetria pode beneficiar 455 condenados por tentativa de golpe e atos de 8 de janeiro"
+  },
+  {
+   "palavra": "8 de janeiro",
+   "titulo": "Moraes anula decisão que permitiu parcelamento de multa de condenada pelo 8 de janeiro"
+  },
+  {
+   "palavra": "8 de janeiro",
+   "titulo": "O impasse da anistia aos golpistas do 8 de Janeiro que dividiu as lideranças do PL e do PT e fez reunião ser cancelada"
+  },
+  {
+   "palavra": "8 de janeiro",
+   "titulo": "Pressionado por bolsonaristas, Valdemar cancela reunião com Lula sobre anistia do 8 de Janeiro"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [],
  "projetos_novos": [
+  {
+   "titulo": "PL 6018/2026",
+   "termos": [
+    "trabalhador"
+   ]
+  },
   {
    "titulo": "PL 6003/2026",
    "termos": [
@@ -80,15 +86,9 @@
    "termos": [
     "ceara"
    ]
-  },
-  {
-   "titulo": "PDL 1277/2026",
-   "termos": [
-    "ceara"
-   ]
   }
  ],
  "discursos": 0,
- "dolar": 5.543,
+ "dolar": 5.5501,
  "selic": 13.75
 }
