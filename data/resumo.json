@@ -1,56 +1,62 @@
 {
- "gerado": "2026-11-30T22:23:17.169653+00:00",
+ "gerado": "2026-12-02T06:50:16.760537+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   456
+   379
   ],
   [
    "Congresso",
-   312
+   263
   ],
   [
    "STF e Justiça",
-   216
+   183
   ],
   [
    "Democracia",
-   164
+   119
   ],
   [
-   "Ceará",
-   116
+   "Trabalho",
+   108
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "BOLSONARO PODE SER BENEFICIADO: STF COMEÇA A JULGAR LEI QUE REDUZ PENAS DOS CONDENADOS PELO 8 DE JANEIRO"
+   "titulo": "Chacina em Natal, anistia do 8 de Janeiro e Copa do Mundo Feminina são destaques no Primeira Pauta"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Lei da Dosimetria pode beneficiar 455 condenados pela trama golpista e pelo 8 de janeiro"
+   "titulo": "Coordenador da transição de Lula lança livro sobre ‘recessão democrática’ e 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Lei da Dosimetria pode beneficiar 455 condenados por tentativa de golpe e atos de 8 de janeiro"
+   "titulo": "Entidades da sociedade pressionam STF a rejeitar a lei da anistia disfarçada aos golpistas de 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Moraes anula decisão que permitiu parcelamento de multa de condenada pelo 8 de janeiro"
+   "titulo": "JUSTIÇA STF julga lei que pode reduzir pena de Bolsonaro e de outros 454 condenados pelo 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "O impasse da anistia aos golpistas do 8 de Janeiro que dividiu as lideranças do PL e do PT e fez reunião ser cancelada"
+   "titulo": "Moraes autoriza ex-ministro da Defesa de Bolsonaro condenado pelo 8 de janeiro a fazer o Enem"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Pressionado por bolsonaristas, Valdemar cancela reunião com Lula sobre anistia do 8 de Janeiro"
+   "titulo": "Presidente do PL ameaça obstruir Congresso para pressionar por anistia aos condenados pelo 8 de Janeiro"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [],
  "projetos_novos": [
+  {
+   "titulo": "MPV 1402/2026",
+   "termos": [
+    "indigena"
+   ]
+  },
   {
    "titulo": "PL 6018/2026",
    "termos": [
@@ -80,15 +86,9 @@
    "termos": [
     "discriminacao"
    ]
-  },
-  {
-   "titulo": "PDL 1285/2026",
-   "termos": [
-    "ceara"
-   ]
   }
  ],
  "discursos": 0,
- "dolar": 5.5501,
+ "dolar": 5.5686,
  "selic": 13.75
 }
