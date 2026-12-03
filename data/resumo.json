@@ -1,56 +1,99 @@
 {
- "gerado": "2026-12-02T06:50:16.760537+00:00",
+ "gerado": "2026-12-03T11:18:49.906725+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   379
+   419
   ],
   [
    "Congresso",
-   263
+   290
   ],
   [
    "STF e Justiça",
-   183
+   237
   ],
   [
    "Democracia",
-   119
+   148
   ],
   [
-   "Trabalho",
-   108
+   "Ceará",
+   100
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Chacina em Natal, anistia do 8 de Janeiro e Copa do Mundo Feminina são destaques no Primeira Pauta"
+   "titulo": "Após mais de dois anos, Moraes manda retirar tornozeleira de réu do 8 de Janeiro em MT"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Coordenador da transição de Lula lança livro sobre ‘recessão democrática’ e 8 de janeiro"
+   "titulo": "Dosimetria deve deixar 70% dos envolvidos no 8 de Janeiro de fora, diz estudo"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Entidades da sociedade pressionam STF a rejeitar a lei da anistia disfarçada aos golpistas de 8 de janeiro"
+   "titulo": "Eduardo da Fonte enviou a Lula pedido de indulto a Jair Bolsonaro e condenados pelo 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "JUSTIÇA STF julga lei que pode reduzir pena de Bolsonaro e de outros 454 condenados pelo 8 de janeiro"
+   "titulo": "Eduardo da Fonte pede a Lula indulto para Bolsonaro e condenados do 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Moraes autoriza ex-ministro da Defesa de Bolsonaro condenado pelo 8 de janeiro a fazer o Enem"
+   "titulo": "Eduardo da Fonte solicita a Lula indulto para Bolsonaro e condenados pelos atos de 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Presidente do PL ameaça obstruir Congresso para pressionar por anistia aos condenados pelo 8 de Janeiro"
+   "titulo": "Entidades pedem ao STF manutenção das penas do 8 de Janeiro antes de julgamento da Lei da Dosimetria"
   }
  ],
  "prazos_7_dias": [],
- "votacoes_recentes": [],
+ "votacoes_recentes": [
+  {
+   "proposicao": "",
+   "descricao": "Mantido o texto. Sim: 289; Não: 128; Total: 417.",
+   "aprovacao": null,
+   "derrota_governo": false
+  },
+  {
+   "proposicao": "",
+   "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 150, de 2022, adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável, ressalv",
+   "aprovacao": 1,
+   "derrota_governo": false
+  },
+  {
+   "proposicao": "REQ 4599/2026",
+   "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; Não: 28; Abstenção: 1; Total: 426.",
+   "aprovacao": 1,
+   "derrota_governo": false
+  },
+  {
+   "proposicao": "REQ 4531/2026",
+   "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 268; Não: 119; Total: 387.",
+   "aprovacao": 1,
+   "derrota_governo": false
+  },
+  {
+   "proposicao": "",
+   "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.402, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. Sim: 295; Não: 114; Abstenção: ",
+   "aprovacao": 1,
+   "derrota_governo": false
+  }
+ ],
  "projetos_novos": [
+  {
+   "titulo": "PL 6075/2026",
+   "termos": [
+    "trabalhador"
+   ]
+  },
+  {
+   "titulo": "PL 6070/2026",
+   "termos": [
+    "discriminacao"
+   ]
+  },
   {
    "titulo": "MPV 1402/2026",
    "termos": [
@@ -74,21 +117,9 @@
    "termos": [
     "indigena"
    ]
-  },
-  {
-   "titulo": "PL 5999/2026",
-   "termos": [
-    "indigena"
-   ]
-  },
-  {
-   "titulo": "PL 5995/2026",
-   "termos": [
-    "discriminacao"
-   ]
   }
  ],
- "discursos": 0,
- "dolar": 5.5686,
+ "discursos": 2,
+ "dolar": 5.5912,
  "selic": 13.75
 }
