@@ -1,83 +1,65 @@
 {
- "gerado": "2026-12-03T11:18:49.906725+00:00",
+ "gerado": "2026-12-04T17:56:57.670382+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   419
-  ],
-  [
-   "Congresso",
-   290
+   346
   ],
   [
    "STF e Justiça",
-   237
+   286
+  ],
+  [
+   "Congresso",
+   255
   ],
   [
    "Democracia",
-   148
+   176
   ],
   [
-   "Ceará",
-   100
+   "Trabalho",
+   108
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Após mais de dois anos, Moraes manda retirar tornozeleira de réu do 8 de Janeiro em MT"
+   "titulo": "Associação do 8 de Janeiro prevê até 549 beneficiados por dosimetria"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Dosimetria deve deixar 70% dos envolvidos no 8 de Janeiro de fora, diz estudo"
+   "titulo": "BBB 27: Casas de Vidro abrem em 8 de janeiro, confirma Tadeu Schmidt"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Eduardo da Fonte enviou a Lula pedido de indulto a Jair Bolsonaro e condenados pelo 8 de janeiro"
+   "titulo": "LEI DA DOSIMETRIA | O Supremo Tribunal Federal começa a julgar às 11h desta sexta-feira, 4, a constitucionalidade da Lei da Dosimetria, que prevê a redução das penas de condenados pela trama golpista e pelos atos de 8 de Janeiro, entre eles o ex-pres"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Eduardo da Fonte pede a Lula indulto para Bolsonaro e condenados do 8 de janeiro"
+   "titulo": "Lei da Dosimetria deixa 70% dos envolvidos no 8 de Janeiro de fora"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Eduardo da Fonte solicita a Lula indulto para Bolsonaro e condenados pelos atos de 8 de janeiro"
+   "titulo": "Moraes diz que STF não poderia ter aplicado penas menores aos condenados do 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Entidades pedem ao STF manutenção das penas do 8 de Janeiro antes de julgamento da Lei da Dosimetria"
+   "titulo": "Moraes diz que eventuais decretos de anistia sobre 8 de Janeiro são inconstitucionais"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [
   {
    "proposicao": "",
-   "descricao": "Mantido o texto. Sim: 289; Não: 128; Total: 417.",
-   "aprovacao": null,
-   "derrota_governo": false
-  },
-  {
-   "proposicao": "",
-   "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 150, de 2022, adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável, ressalv",
-   "aprovacao": 1,
-   "derrota_governo": false
-  },
-  {
-   "proposicao": "REQ 4599/2026",
-   "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; Não: 28; Abstenção: 1; Total: 426.",
-   "aprovacao": 1,
-   "derrota_governo": false
-  },
-  {
-   "proposicao": "REQ 4531/2026",
-   "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 268; Não: 119; Total: 387.",
+   "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. ",
    "aprovacao": 1,
    "derrota_governo": false
   },
   {
    "proposicao": "",
-   "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.402, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. Sim: 295; Não: 114; Abstenção: ",
-   "aprovacao": 1,
+   "descricao": "Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445.",
+   "aprovacao": 0,
    "derrota_governo": false
   }
  ],
@@ -120,6 +102,6 @@
   }
  ],
  "discursos": 2,
- "dolar": 5.5912,
+ "dolar": 5.6934,
  "selic": 13.75
 }
