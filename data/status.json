@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-05T01:53:28.507268+00:00",
- "novas": 715,
+ "atualizado": "2026-12-05T10:53:14.052663+00:00",
+ "novas": 301,
  "buscas": [
   {
    "busca": "Política nacional",
    "ok": true,
-   "itens": 65,
-   "segundos": 0.5
+   "itens": 62,
+   "segundos": 0.4
   },
   {
    "busca": "Câmara dos Deputados",
@@ -24,25 +24,25 @@
    "busca": "STF",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Governo federal",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Ceará",
    "ok": true,
-   "itens": 47,
-   "segundos": 0.4
+   "itens": 46,
+   "segundos": 0.5
   },
   {
    "busca": "Fortaleza",
    "ok": true,
-   "itens": 56,
-   "segundos": 0.4
+   "itens": 52,
+   "segundos": 0.3
   },
   {
    "busca": "Povos indígenas",
@@ -60,19 +60,19 @@
    "busca": "Trabalho",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: g1",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.7
   },
   {
    "busca": "Fonte: Folha de S.Paulo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.9
   },
   {
    "busca": "Fonte: Estadão",
@@ -114,7 +114,7 @@
    "busca": "Fonte: Agência Câmara",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Agência Senado",
@@ -156,25 +156,25 @@
    "busca": "Fonte: Revista Oeste",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Gazeta do Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Jovem Pan",
    "ok": true,
-   "itens": 86,
+   "itens": 85,
    "segundos": 0.3
   },
   {
    "busca": "Fonte: Aos Fatos",
    "ok": true,
-   "itens": 41,
-   "segundos": 0.3
+   "itens": 27,
+   "segundos": 0.2
   },
   {
    "busca": "Fonte: Projeto Comprova",
@@ -186,19 +186,19 @@
    "busca": "Feed: Agência Brasil",
    "ok": true,
    "itens": 10,
-   "segundos": 0.6
+   "segundos": 0.8
   },
   {
    "busca": "Feed: Agência Câmara",
    "ok": true,
    "itens": 20,
-   "segundos": 1.4
+   "segundos": 1.0
   },
   {
    "busca": "Feed: Agência Senado",
    "ok": true,
    "itens": 15,
-   "segundos": 2.3
+   "segundos": 1.2
   }
  ]
 }
