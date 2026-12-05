@@ -1,65 +1,65 @@
 {
- "gerado": "2026-12-04T17:56:57.670382+00:00",
+ "gerado": "2026-12-05T17:57:31.165087+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   346
+   271
   ],
   [
    "STF e Justiça",
-   286
-  ],
-  [
-   "Congresso",
-   255
+   214
   ],
   [
    "Democracia",
-   176
+   143
   ],
   [
-   "Trabalho",
-   108
+   "Congresso",
+   124
+  ],
+  [
+   "Ceará",
+   87
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Associação do 8 de Janeiro prevê até 549 beneficiados por dosimetria"
+   "titulo": "Alexandre de Moraes vota por redução de penas dos condenados pelo 8 de janeiro e mantém proibição de anistia"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "BBB 27: Casas de Vidro abrem em 8 de janeiro, confirma Tadeu Schmidt"
+   "titulo": "Bolsonaristas mantêm plano de anistia integral ao 8 de Janeiro apesar de contrariedade de Moraes"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "LEI DA DOSIMETRIA | O Supremo Tribunal Federal começa a julgar às 11h desta sexta-feira, 4, a constitucionalidade da Lei da Dosimetria, que prevê a redução das penas de condenados pela trama golpista e pelos atos de 8 de Janeiro, entre eles o ex-pres"
+   "titulo": "Com votos de Moraes, Toffoli, Gilmar e Zanin, STF fica a dois votos de validar redução de penas do 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Lei da Dosimetria deixa 70% dos envolvidos no 8 de Janeiro de fora"
+   "titulo": "Condenados pelo 8 de janeiro já pagaram, diz deputado relator da Dosimetria"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Moraes diz que STF não poderia ter aplicado penas menores aos condenados do 8 de Janeiro"
+   "titulo": "Lei da Dosimetria pode diminuir penas de até 549 réus condenados pelo 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Moraes diz que eventuais decretos de anistia sobre 8 de Janeiro são inconstitucionais"
+   "titulo": "Lei da dosimetria que pode reduzir pena de condenados do 8 de janeiro fica a um voto de ser aprovada no STF"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [
   {
    "proposicao": "",
-   "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. ",
+   "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
    "aprovacao": 1,
    "derrota_governo": false
   },
   {
    "proposicao": "",
-   "descricao": "Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445.",
-   "aprovacao": 0,
+   "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
+   "aprovacao": 1,
    "derrota_governo": false
   }
  ],
@@ -87,21 +87,9 @@
    "termos": [
     "trabalhador"
    ]
-  },
-  {
-   "titulo": "PL 6003/2026",
-   "termos": [
-    "indigena"
-   ]
-  },
-  {
-   "titulo": "PL 6001/2026",
-   "termos": [
-    "indigena"
-   ]
   }
  ],
- "discursos": 2,
+ "discursos": 3,
  "dolar": 5.6934,
- "selic": 13.75
+ "selic": null
 }
