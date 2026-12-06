@@ -1,68 +1,55 @@
 {
- "gerado": "2026-12-05T17:57:31.165087+00:00",
+ "gerado": "2026-12-06T17:49:48.964066+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   271
+   202
   ],
   [
    "STF e Justiça",
-   214
-  ],
-  [
-   "Democracia",
-   143
+   183
   ],
   [
    "Congresso",
-   124
+   135
   ],
   [
-   "Ceará",
-   87
+   "Democracia",
+   130
+  ],
+  [
+   "Trabalho",
+   58
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Alexandre de Moraes vota por redução de penas dos condenados pelo 8 de janeiro e mantém proibição de anistia"
+   "titulo": "JUSTIÇA | Com o voto de Flávio Dino, que acompanhou o relator Alexandre de Moraes, o STF formou maioria a favor da Lei da Dosimetria, que prevê a redução das penas de condenados pela trama golpista e pelos atos de 8 de Janeiro, entre eles Jair Bolso"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Bolsonaristas mantêm plano de anistia integral ao 8 de Janeiro apesar de contrariedade de Moraes"
+   "titulo": "Lei da Dosimetria: STF forma maioria para reduzir penas de condenados pelo 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Com votos de Moraes, Toffoli, Gilmar e Zanin, STF fica a dois votos de validar redução de penas do 8 de Janeiro"
+   "titulo": "Moraes e Nunes Marques divergem sobre anistia a condenados pelo 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Condenados pelo 8 de janeiro já pagaram, diz deputado relator da Dosimetria"
+   "titulo": "O plenário do STF (Supremo Tribunal Federal) formou maioria para validar a Lei da Dosimetria, que permite reduzir a pena de condenados pelos ataques de 8 de Janeiro de 2023 e pela trama golpista e deve beneficiar o ex-presidente Jair Bolsonaro (PL). A"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Lei da Dosimetria pode diminuir penas de até 549 réus condenados pelo 8 de Janeiro"
+   "titulo": "STF abre caminho para redução das penas do 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Lei da dosimetria que pode reduzir pena de condenados do 8 de janeiro fica a um voto de ser aprovada no STF"
+   "titulo": "STF chega a cinco votos a favor de lei que pode reduzir pena de Bolsonaro e condenados pelo 8 de Janeiro"
   }
  ],
  "prazos_7_dias": [],
- "votacoes_recentes": [
-  {
-   "proposicao": "",
-   "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
-   "aprovacao": 1,
-   "derrota_governo": false
-  },
-  {
-   "proposicao": "",
-   "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
-   "aprovacao": 1,
-   "derrota_governo": false
-  }
- ],
+ "votacoes_recentes": [],
  "projetos_novos": [
   {
    "titulo": "PL 6075/2026",
@@ -89,7 +76,7 @@
    ]
   }
  ],
- "discursos": 3,
+ "discursos": 0,
  "dolar": 5.6934,
- "selic": null
+ "selic": 13.75
 }
