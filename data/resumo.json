@@ -1,51 +1,51 @@
 {
- "gerado": "2026-12-06T17:49:48.964066+00:00",
+ "gerado": "2026-12-07T22:47:21.980018+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   202
-  ],
-  [
-   "STF e Justiça",
-   183
+   291
   ],
   [
    "Congresso",
-   135
+   244
+  ],
+  [
+   "STF e Justiça",
+   201
   ],
   [
    "Democracia",
-   130
+   170
   ],
   [
-   "Trabalho",
-   58
+   "Povos indígenas",
+   109
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "JUSTIÇA | Com o voto de Flávio Dino, que acompanhou o relator Alexandre de Moraes, o STF formou maioria a favor da Lei da Dosimetria, que prevê a redução das penas de condenados pela trama golpista e pelos atos de 8 de Janeiro, entre eles Jair Bolso"
+   "titulo": "CNH prorrogada: motoristas têm até 8 de janeiro para renovar"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Lei da Dosimetria: STF forma maioria para reduzir penas de condenados pelo 8 de Janeiro"
+   "titulo": "Cida Ramos e Cabo Gilberto divergem sobre dosimetria aos condenados do 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Moraes e Nunes Marques divergem sobre anistia a condenados pelo 8 de Janeiro"
+   "titulo": "DPU acusa Moraes de atuar como delegado e pede anulação de ação do 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "O plenário do STF (Supremo Tribunal Federal) formou maioria para validar a Lei da Dosimetria, que permite reduzir a pena de condenados pelos ataques de 8 de Janeiro de 2023 e pela trama golpista e deve beneficiar o ex-presidente Jair Bolsonaro (PL). A"
+   "titulo": "Decisão do STF sobre dosimetria pode reduzir penas de 455 réus do 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "STF abre caminho para redução das penas do 8 de Janeiro"
+   "titulo": "Defensoria alerta STF sobre risco de suicídio de condenada pelo 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "STF chega a cinco votos a favor de lei que pode reduzir pena de Bolsonaro e condenados pelo 8 de Janeiro"
+   "titulo": "Defesas de condenados do 8 de janeiro preparam novos recursos para diminuição de penas após STF manter Lei da Dosimetria"
   }
  ],
  "prazos_7_dias": [],
@@ -77,6 +77,6 @@
   }
  ],
  "discursos": 0,
- "dolar": 5.6934,
+ "dolar": 5.6706,
  "selic": 13.75
 }
