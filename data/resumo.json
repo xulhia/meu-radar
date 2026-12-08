@@ -1,56 +1,69 @@
 {
- "gerado": "2026-12-07T22:47:21.980018+00:00",
+ "gerado": "2026-12-08T21:21:57.099936+00:00",
  "temas_em_alta": [
   [
-   "Governo federal",
-   291
-  ],
-  [
    "Congresso",
-   244
+   297
   ],
   [
-   "STF e Justiça",
-   201
+   "Governo federal",
+   287
   ],
   [
    "Democracia",
-   170
+   179
   ],
   [
-   "Povos indígenas",
-   109
+   "STF e Justiça",
+   161
+  ],
+  [
+   "Ceará",
+   102
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "CNH prorrogada: motoristas têm até 8 de janeiro para renovar"
+   "titulo": "Condenados pelo 8 de Janeiro em MS já fazem contas das reduções das penas"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Cida Ramos e Cabo Gilberto divergem sobre dosimetria aos condenados do 8 de janeiro"
+   "titulo": "DPU acusa Moraes de agir como delegado e pede anulação de ação do 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPU acusa Moraes de atuar como delegado e pede anulação de ação do 8 de janeiro"
+   "titulo": "DPU aponta que Moraes atua como delegado em casos do 8 de janeiro no STF"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Decisão do STF sobre dosimetria pode reduzir penas de 455 réus do 8 de janeiro"
+   "titulo": "DPU diz que Moraes atua como delegado e aponta \"animosidade\" contra réus do 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Defensoria alerta STF sobre risco de suicídio de condenada pelo 8 de janeiro"
+   "titulo": "DPU pede anulação de ação do 8 de Janeiro e acusa Moraes de extrapolar funções"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Defesas de condenados do 8 de janeiro preparam novos recursos para diminuição de penas após STF manter Lei da Dosimetria"
+   "titulo": "DPU pede anulação de ação do 8 de Janeiro e contesta Moraes"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [],
  "projetos_novos": [
+  {
+   "titulo": "PDL 1356/2026",
+   "termos": [
+    "indigena",
+    "terra indigena"
+   ]
+  },
+  {
+   "titulo": "PL 6167/2026",
+   "termos": [
+    "trabalhador"
+   ]
+  },
   {
    "titulo": "PL 6075/2026",
    "termos": [
@@ -62,21 +75,9 @@
    "termos": [
     "discriminacao"
    ]
-  },
-  {
-   "titulo": "MPV 1402/2026",
-   "termos": [
-    "indigena"
-   ]
-  },
-  {
-   "titulo": "PL 6018/2026",
-   "termos": [
-    "trabalhador"
-   ]
   }
  ],
  "discursos": 0,
- "dolar": 5.6706,
+ "dolar": 5.7726,
  "selic": 13.75
 }
