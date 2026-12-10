@@ -1,56 +1,74 @@
 {
- "gerado": "2026-12-08T21:21:57.099936+00:00",
+ "gerado": "2026-12-10T00:03:29.320281+00:00",
  "temas_em_alta": [
   [
    "Congresso",
-   297
+   352
   ],
   [
    "Governo federal",
-   287
-  ],
-  [
-   "Democracia",
-   179
+   295
   ],
   [
    "STF e Justiça",
-   161
+   187
   ],
   [
-   "Ceará",
-   102
+   "Democracia",
+   138
+  ],
+  [
+   "Trabalho",
+   126
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Condenados pelo 8 de Janeiro em MS já fazem contas das reduções das penas"
+   "titulo": "Concurso GCM Campinas SP: inscrições até 8 de janeiro!"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPU acusa Moraes de agir como delegado e pede anulação de ação do 8 de Janeiro"
+   "titulo": "DPE-PA abre 100 vagas de estágio em direito com inscrições até 8 de janeiro; saiba como se inscrever"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPU aponta que Moraes atua como delegado em casos do 8 de janeiro no STF"
+   "titulo": "DPU diz que Moraes agiu como delegado em ação do 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPU diz que Moraes atua como delegado e aponta \"animosidade\" contra réus do 8 de janeiro"
+   "titulo": "DPU diz que Moraes atuou como delegado em ação do 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPU pede anulação de ação do 8 de Janeiro e acusa Moraes de extrapolar funções"
+   "titulo": "DPU pede anulação de ação penal do 8 de Janeiro e diz que Moraes atuou como autoridade policial"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPU pede anulação de ação do 8 de Janeiro e contesta Moraes"
+   "titulo": "DPU questiona Moraes e pede anular ação do 8 de Janeiro de agricultor do Paraná"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [],
  "projetos_novos": [
+  {
+   "titulo": "PL 6231/2026",
+   "termos": [
+    "racismo"
+   ]
+  },
+  {
+   "titulo": "PL 6219/2026",
+   "termos": [
+    "discriminacao"
+   ]
+  },
+  {
+   "titulo": "PL 6197/2026",
+   "termos": [
+    "ceara"
+   ]
+  },
   {
    "titulo": "PDL 1356/2026",
    "termos": [
@@ -69,15 +87,9 @@
    "termos": [
     "trabalhador"
    ]
-  },
-  {
-   "titulo": "PL 6070/2026",
-   "termos": [
-    "discriminacao"
-   ]
   }
  ],
- "discursos": 0,
- "dolar": 5.7726,
+ "discursos": 7,
+ "dolar": 5.6853,
  "selic": 13.75
 }
