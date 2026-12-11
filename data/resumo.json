@@ -1,56 +1,75 @@
 {
- "gerado": "2026-12-10T00:03:29.320281+00:00",
+ "gerado": "2026-12-11T02:34:52.049911+00:00",
  "temas_em_alta": [
   [
-   "Congresso",
-   352
+   "Governo federal",
+   353
   ],
   [
-   "Governo federal",
-   295
+   "Congresso",
+   317
   ],
   [
    "STF e Justiça",
-   187
+   215
   ],
   [
    "Democracia",
-   138
+   111
   ],
   [
    "Trabalho",
-   126
+   111
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Concurso GCM Campinas SP: inscrições até 8 de janeiro!"
+   "titulo": "ATENÇÃO AO PRAZO - Eleitores que não votaram no segundo turno têm até 8 de janeiro para justificar ausência"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPE-PA abre 100 vagas de estágio em direito com inscrições até 8 de janeiro; saiba como se inscrever"
+   "titulo": "CNH vencida: prazo para renovar sem multa acaba em 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPU diz que Moraes agiu como delegado em ação do 8 de janeiro"
+   "titulo": "Ministro do STF arquiva investigação contra rondonienses ligados aos atos de 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPU diz que Moraes atuou como delegado em ação do 8 de janeiro"
+   "titulo": "Moraes arquiva investigação contra 25 rondonienses ligados ao 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DPU pede anulação de ação penal do 8 de Janeiro e diz que Moraes atuou como autoridade policial"
+   "titulo": "Moraes não concedeu liberdade a Bolsonaro e outros presos pelo 8 de Janeiro"
   },
   {
-   "palavra": "8 de janeiro",
-   "titulo": "DPU questiona Moraes e pede anular ação do 8 de Janeiro de agricultor do Paraná"
+   "palavra": "anistia",
+   "titulo": "Comissão de Anistia julga processos de professores expurgados da Ufrgs"
   }
  ],
  "prazos_7_dias": [],
- "votacoes_recentes": [],
+ "votacoes_recentes": [
+  {
+   "proposicao": "",
+   "descricao": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
+   "aprovacao": 1,
+   "derrota_governo": false
+  },
+  {
+   "proposicao": "",
+   "descricao": "Aprovada a Preferência. Sim: 339; Não: 102; Total: 441.",
+   "aprovacao": 1,
+   "derrota_governo": false
+  }
+ ],
  "projetos_novos": [
+  {
+   "titulo": "PL 6239/2026",
+   "termos": [
+    "discriminacao"
+   ]
+  },
   {
    "titulo": "PL 6231/2026",
    "termos": [
@@ -81,15 +100,9 @@
    "termos": [
     "trabalhador"
    ]
-  },
-  {
-   "titulo": "PL 6075/2026",
-   "termos": [
-    "trabalhador"
-   ]
   }
  ],
- "discursos": 7,
- "dolar": 5.6853,
+ "discursos": 10,
+ "dolar": 5.7344,
  "selic": 13.75
 }
