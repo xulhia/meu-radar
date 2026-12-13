@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-13T01:02:54.695024+00:00",
- "novas": 937,
+ "atualizado": "2026-12-13T03:00:34.485176+00:00",
+ "novas": 139,
  "buscas": [
   {
    "busca": "Política nacional",
    "ok": true,
-   "itens": 60,
+   "itens": 59,
    "segundos": 0.5
   },
   {
@@ -18,13 +18,13 @@
    "busca": "Senado",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.7
   },
   {
    "busca": "STF",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "Governo federal",
@@ -35,13 +35,13 @@
   {
    "busca": "Ceará",
    "ok": true,
-   "itens": 55,
+   "itens": 54,
    "segundos": 0.5
   },
   {
    "busca": "Fortaleza",
    "ok": true,
-   "itens": 61,
+   "itens": 62,
    "segundos": 0.5
   },
   {
@@ -54,7 +54,7 @@
    "busca": "Democracia",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.6
   },
   {
    "busca": "Trabalho",
@@ -72,37 +72,37 @@
    "busca": "Fonte: Folha de S.Paulo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Estadão",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: O Globo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.7
+   "segundos": 0.6
   },
   {
    "busca": "Fonte: CNN Brasil",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.6
   },
   {
    "busca": "Fonte: Poder360",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.6
   },
   {
    "busca": "Fonte: Metrópoles",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Agência Brasil",
@@ -114,7 +114,7 @@
    "busca": "Fonte: Agência Câmara",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Agência Senado",
@@ -130,20 +130,18 @@
   },
   {
    "busca": "Fonte: Diário do Nordeste",
-   "ok": true,
-   "itens": 100,
-   "segundos": 0.5
+   "ok": false,
+   "erro": "HTTP Error 429: Too Many Requests"
   },
   {
    "busca": "Fonte: CartaCapital",
-   "ok": true,
-   "itens": 100,
-   "segundos": 0.6
+   "ok": false,
+   "erro": "HTTP Error 429: Too Many Requests"
   },
   {
    "busca": "Fonte: Brasil de Fato",
    "ok": true,
-   "itens": 78,
+   "itens": 77,
    "segundos": 0.4
   },
   {
@@ -166,15 +164,14 @@
   },
   {
    "busca": "Fonte: Jovem Pan",
-   "ok": true,
-   "itens": 100,
-   "segundos": 0.5
+   "ok": false,
+   "erro": "HTTP Error 429: Too Many Requests"
   },
   {
    "busca": "Fonte: Aos Fatos",
    "ok": true,
    "itens": 4,
-   "segundos": 0.2
+   "segundos": 0.3
   },
   {
    "busca": "Fonte: Projeto Comprova",
@@ -186,19 +183,19 @@
    "busca": "Feed: Agência Brasil",
    "ok": true,
    "itens": 10,
-   "segundos": 0.7
+   "segundos": 0.6
   },
   {
    "busca": "Feed: Agência Câmara",
    "ok": true,
    "itens": 20,
-   "segundos": 1.5
+   "segundos": 1.6
   },
   {
    "busca": "Feed: Agência Senado",
    "ok": true,
    "itens": 15,
-   "segundos": 1.5
+   "segundos": 1.8
   }
  ]
 }
