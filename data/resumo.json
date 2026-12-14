@@ -1,51 +1,51 @@
 {
- "gerado": "2026-12-13T01:07:33.395830+00:00",
+ "gerado": "2026-12-14T00:52:29.480065+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   213
+   93
   ],
   [
    "STF e Justiça",
-   112
+   76
   ],
   [
    "Congresso",
-   90
+   50
+  ],
+  [
+   "Ceará",
+   29
   ],
   [
    "Trabalho",
-   59
-  ],
-  [
-   "Democracia",
-   59
+   28
   ]
  ],
  "alertas_noticias": [
   {
-   "palavra": "8 de janeiro",
-   "titulo": "Condições do STF podem influenciar aplicação da Lei da Dosimetria para réus de 8 de janeiro"
-  },
-  {
-   "palavra": "8 de janeiro",
-   "titulo": "Lei da Dosimetria pode reduzir penas de Bolsonaro e de condenados pelo 8 de Janeiro"
+   "palavra": "anistia",
+   "titulo": "Anistia 2026 em Mairinque: adesão pode ser feita até 3 de março de 2027"
   },
   {
    "palavra": "anistia",
-   "titulo": "Após anistia, Puigdemont volta à Espanha e pede retomada da luta por independência da Catalunha"
+   "titulo": "Lei da dosimetria significa anistia para golpistas?"
   },
   {
    "palavra": "anistia",
-   "titulo": "Dosimetria aproxima Congresso e STF e reduz pressão por anistia, mas não encerra disputa política"
+   "titulo": "Separatista catalão Puigdemont retorna à Espanha após decisão sobre anistia"
   },
   {
-   "palavra": "anistia",
-   "titulo": "Jacareí: anistia com 100% de desconto em juros e multas termina em 23 de dezembro"
+   "palavra": "golpe",
+   "titulo": "Americano leva golpe ilegal nas partes íntimas, vomita no octógono e sai carregado de luta no UFC 335"
   },
   {
-   "palavra": "anistia",
-   "titulo": "Projeto prevê anistia de multas e juros de tributos para entidades sem fins lucrativos em Candiota"
+   "palavra": "golpe",
+   "titulo": "Bobby Green Perde Duelo De Veteranos Marcado Por Golpe Ilegal No UFC 335"
+  },
+  {
+   "palavra": "golpe",
+   "titulo": "Body Press (Golpe Lutador): poder, efeito e 154 Pokémon"
   }
  ],
  "prazos_7_dias": [],
@@ -89,7 +89,7 @@
    ]
   }
  ],
- "discursos": 1,
- "dolar": 5.7407,
- "selic": 13.75
+ "discursos": 0,
+ "dolar": null,
+ "selic": null
 }
