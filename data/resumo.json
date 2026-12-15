@@ -1,51 +1,51 @@
 {
- "gerado": "2026-12-14T00:52:29.480065+00:00",
+ "gerado": "2026-12-15T06:35:04.480725+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   93
-  ],
-  [
-   "STF e Justiça",
-   76
+   346
   ],
   [
    "Congresso",
-   50
+   241
+  ],
+  [
+   "STF e Justiça",
+   231
+  ],
+  [
+   "Democracia",
+   121
   ],
   [
    "Ceará",
-   29
-  ],
-  [
-   "Trabalho",
-   28
+   119
   ]
  ],
  "alertas_noticias": [
   {
-   "palavra": "anistia",
-   "titulo": "Anistia 2026 em Mairinque: adesão pode ser feita até 3 de março de 2027"
+   "palavra": "8 de janeiro",
+   "titulo": "De Cos assume presidência do BCE em 8 de janeiro, quando Lagarde deixa o cargo"
   },
   {
-   "palavra": "anistia",
-   "titulo": "Lei da dosimetria significa anistia para golpistas?"
+   "palavra": "8 de janeiro",
+   "titulo": "EA Sports FC 27 abre votação do TOTY até 8 de janeiro"
   },
   {
-   "palavra": "anistia",
-   "titulo": "Separatista catalão Puigdemont retorna à Espanha após decisão sobre anistia"
+   "palavra": "8 de janeiro",
+   "titulo": "Infrações por dirigir com CNH vencida somam R$ 60,2 milhões em 2026; prazo de renovação vai até 8 de janeiro"
   },
   {
-   "palavra": "golpe",
-   "titulo": "Americano leva golpe ilegal nas partes íntimas, vomita no octógono e sai carregado de luta no UFC 335"
+   "palavra": "8 de janeiro",
+   "titulo": "Mercado Público de Porto Alegre mantém decoração natalina até 8 de janeiro"
   },
   {
-   "palavra": "golpe",
-   "titulo": "Bobby Green Perde Duelo De Veteranos Marcado Por Golpe Ilegal No UFC 335"
+   "palavra": "8 de janeiro",
+   "titulo": "Motoristas com CNH vencida têm até 8 de janeiro para evitar multa de quase R$ 300"
   },
   {
-   "palavra": "golpe",
-   "titulo": "Body Press (Golpe Lutador): poder, efeito e 154 Pokémon"
+   "palavra": "8 de janeiro",
+   "titulo": "Secretaria de Educação terá apenas atendimento interno de 4 a 8 de janeiro"
   }
  ],
  "prazos_7_dias": [],
@@ -90,6 +90,6 @@
   }
  ],
  "discursos": 0,
- "dolar": null,
- "selic": null
+ "dolar": 5.7686,
+ "selic": 13.75
 }
