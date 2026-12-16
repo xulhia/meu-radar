@@ -1,51 +1,51 @@
 {
- "gerado": "2026-12-16T04:21:34.388920+00:00",
+ "gerado": "2026-12-16T19:28:41.965188+00:00",
  "temas_em_alta": [
   [
-   "Governo federal",
-   309
+   "Congresso",
+   357
   ],
   [
-   "Congresso",
-   247
+   "Governo federal",
+   348
   ],
   [
    "STF e Justiça",
-   239
+   288
+  ],
+  [
+   "Trabalho",
+   164
   ],
   [
    "Democracia",
-   116
-  ],
-  [
-   "Ceará",
-   111
+   161
   ]
  ],
  "alertas_noticias": [
+  {
+   "palavra": "8 de janeiro",
+   "titulo": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena para condenados pelo 8 de janeiro"
+  },
   {
    "palavra": "8 de janeiro",
    "titulo": "Comissão de Segurança aprova relatório sobre denúncias contra presos do 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Deputados querem levar à OEA denúncias sobre o 8 de Janeiro"
+   "titulo": "Câmara inaugura nova maquete do Congresso, para substituir a que foi quebrada no 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Do 8 de Janeiro ao Master, Ibaneis volta à mira do Supremo"
+   "titulo": "Dosimetria: entenda o que pode mudar nas penas de Bolsonaro e dos condenados pelo 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Dosimetria: veja o que muda para Bolsonaro e condenados pelo 8 de janeiro após STF validar a lei"
+   "titulo": "Eleitores que não votaram no segundo turno têm até 8 de janeiro para justificar ausência - Cotidiano - Notícia"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "INSS de dezembro: só finais 1 e 2 recebem antes do Natal; veja as datas até 8 de janeiro"
-  },
-  {
-   "palavra": "8 de janeiro",
-   "titulo": "Lei da Dosimetria: STF valida medida que deve reduzir pena de Bolsonaro e condenados pelo 8 de janeiro"
+   "titulo": "Lei da Dosimetria pode reduzir penas de Bolsonaro e condenados pelos atos de 8 de janeiro"
   }
  ],
  "prazos_7_dias": [],
@@ -83,6 +83,12 @@
  ],
  "projetos_novos": [
   {
+   "titulo": "PL 6327/2026",
+   "termos": [
+    "trabalhador"
+   ]
+  },
+  {
    "titulo": "PLP 351/2026",
    "termos": [
     "indigena"
@@ -111,15 +117,9 @@
    "termos": [
     "racismo"
    ]
-  },
-  {
-   "titulo": "PL 6219/2026",
-   "termos": [
-    "discriminacao"
-   ]
   }
  ],
  "discursos": 0,
- "dolar": 5.7868,
+ "dolar": 5.7691,
  "selic": 13.75
 }
