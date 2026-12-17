@@ -1,25 +1,25 @@
 {
- "gerado": "2026-12-16T19:28:41.965188+00:00",
+ "gerado": "2026-12-17T15:48:15.800257+00:00",
  "temas_em_alta": [
   [
    "Congresso",
-   357
+   442
   ],
   [
    "Governo federal",
-   348
+   333
   ],
   [
    "STF e Justiça",
-   288
+   272
   ],
   [
    "Trabalho",
-   164
+   161
   ],
   [
    "Democracia",
-   161
+   144
   ]
  ],
  "alertas_noticias": [
@@ -29,7 +29,7 @@
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Comissão de Segurança aprova relatório sobre denúncias contra presos do 8 de Janeiro"
+   "titulo": "CNH prorrogada: contagem de 30 dias leva prazo para renovar a 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
@@ -37,51 +37,45 @@
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Dosimetria: entenda o que pode mudar nas penas de Bolsonaro e dos condenados pelo 8 de Janeiro"
+   "titulo": "Encontro na Alesp reúne mulheres em defesa da anistia aos envolvidos no 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Eleitores que não votaram no segundo turno têm até 8 de janeiro para justificar ausência - Cotidiano - Notícia"
+   "titulo": "Fiscalização contra transporte irregular é prorrogada até 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Lei da Dosimetria pode reduzir penas de Bolsonaro e condenados pelos atos de 8 de janeiro"
+   "titulo": "JULIANA DAL PIVA: Moraes começa a reduzir as penas dos condenados pelos atos golpistas de 8 de janeiro"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [
   {
    "proposicao": "",
-   "descricao": "Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
-   "aprovacao": 1,
-   "derrota_governo": true
-  },
-  {
-   "proposicao": "",
-   "descricao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
-   "aprovacao": 1,
+   "descricao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+   "aprovacao": null,
    "derrota_governo": false
   },
   {
    "proposicao": "",
-   "descricao": "Rejeitada a Emenda de Plenário n. 8. Sim: 115; Não: 161; Total: 276.",
-   "aprovacao": 0,
-   "derrota_governo": false
-  },
-  {
-   "proposicao": "",
-   "descricao": "Rejeitadas as Emendas de Plenário ao Substitutivo. Sim: 102; Não: 326; Total: 428.",
-   "aprovacao": 0,
-   "derrota_governo": false
-  },
-  {
-   "proposicao": "",
-   "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 361; Não: 105; Total: 46",
+   "descricao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
    "aprovacao": 1,
    "derrota_governo": false
   }
  ],
  "projetos_novos": [
+  {
+   "titulo": "PLP 357/2026",
+   "termos": [
+    "8 de janeiro"
+   ]
+  },
+  {
+   "titulo": "PL 6354/2026",
+   "termos": [
+    "clt"
+   ]
+  },
   {
    "titulo": "PL 6327/2026",
    "termos": [
@@ -105,21 +99,9 @@
    "termos": [
     "8 de janeiro"
    ]
-  },
-  {
-   "titulo": "PL 6239/2026",
-   "termos": [
-    "discriminacao"
-   ]
-  },
-  {
-   "titulo": "PL 6231/2026",
-   "termos": [
-    "racismo"
-   ]
   }
  ],
  "discursos": 0,
- "dolar": 5.7691,
- "selic": 13.75
+ "dolar": null,
+ "selic": null
 }
