@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-18T15:41:43.360760+00:00",
- "novas": 310,
+ "atualizado": "2026-12-18T19:00:08.626200+00:00",
+ "novas": 420,
  "buscas": [
   {
    "busca": "Política nacional",
    "ok": true,
-   "itens": 61,
-   "segundos": 0.4
+   "itens": 62,
+   "segundos": 0.5
   },
   {
    "busca": "Câmara dos Deputados",
@@ -24,7 +24,7 @@
    "busca": "STF",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.4
   },
   {
    "busca": "Governo federal",
@@ -35,7 +35,7 @@
   {
    "busca": "Ceará",
    "ok": true,
-   "itens": 50,
+   "itens": 51,
    "segundos": 0.4
   },
   {
@@ -48,7 +48,7 @@
    "busca": "Povos indígenas",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Democracia",
@@ -78,13 +78,13 @@
    "busca": "Fonte: Estadão",
    "ok": true,
    "itens": 100,
-   "segundos": 1.0
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: O Globo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: CNN Brasil",
@@ -126,13 +126,13 @@
    "busca": "Fonte: O Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Diário do Nordeste",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: CartaCapital",
@@ -150,31 +150,29 @@
    "busca": "Fonte: Revista Fórum",
    "ok": true,
    "itens": 100,
-   "segundos": 0.3
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Revista Oeste",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Gazeta do Povo",
-   "ok": true,
-   "itens": 100,
-   "segundos": 0.4
+   "ok": false,
+   "erro": "HTTP Error 429: Too Many Requests"
   },
   {
    "busca": "Fonte: Jovem Pan",
    "ok": true,
-   "itens": 96,
-   "segundos": 0.4
+   "itens": 95,
+   "segundos": 0.3
   },
   {
    "busca": "Fonte: Aos Fatos",
-   "ok": true,
-   "itens": 100,
-   "segundos": 0.3
+   "ok": false,
+   "erro": "HTTP Error 429: Too Many Requests"
   },
   {
    "busca": "Fonte: Projeto Comprova",
@@ -192,13 +190,13 @@
    "busca": "Feed: Agência Câmara",
    "ok": true,
    "itens": 20,
-   "segundos": 1.2
+   "segundos": 1.3
   },
   {
    "busca": "Feed: Agência Senado",
    "ok": true,
    "itens": 15,
-   "segundos": 1.2
+   "segundos": 2.2
   }
  ]
 }
