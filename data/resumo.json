@@ -1,51 +1,51 @@
 {
- "gerado": "2026-12-17T15:48:15.800257+00:00",
+ "gerado": "2026-12-18T15:46:47.951561+00:00",
  "temas_em_alta": [
   [
    "Congresso",
-   442
+   426
   ],
   [
    "Governo federal",
-   333
+   340
   ],
   [
    "STF e Justiça",
-   272
+   316
   ],
   [
    "Trabalho",
-   161
+   206
   ],
   [
    "Democracia",
-   144
+   173
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena para condenados pelo 8 de janeiro"
+   "titulo": "Advogado de Bolsonaro diz que penas do 8 de janeiro foram exageradas"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "CNH prorrogada: contagem de 30 dias leva prazo para renovar a 8 de janeiro"
+   "titulo": "Após validação da Lei da Dosimetria, Moraes revisa penas de 37 condenados pelo 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Câmara inaugura nova maquete do Congresso, para substituir a que foi quebrada no 8 de janeiro"
+   "titulo": "CRF-CE e CFF Itinerante chegam a Barbalha no dia 8 de janeiro de 2027"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Encontro na Alesp reúne mulheres em defesa da anistia aos envolvidos no 8 de janeiro"
+   "titulo": "Cage the Elephant lança “I Love You Anyway” em 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Fiscalização contra transporte irregular é prorrogada até 8 de janeiro"
+   "titulo": "Chamada Escolar 2027: resultado sai em 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "JULIANA DAL PIVA: Moraes começa a reduzir as penas dos condenados pelos atos golpistas de 8 de janeiro"
+   "titulo": "Com base na Lei da Dosimetria, Alexandre de Moraes reduz pena de condenado do 8 de Janeiro"
   }
  ],
  "prazos_7_dias": [],
@@ -55,53 +55,47 @@
    "descricao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
    "aprovacao": null,
    "derrota_governo": false
-  },
-  {
-   "proposicao": "",
-   "descricao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
-   "aprovacao": 1,
-   "derrota_governo": false
   }
  ],
  "projetos_novos": [
   {
-   "titulo": "PLP 357/2026",
+   "titulo": "PL 6468/2026",
    "termos": [
-    "8 de janeiro"
+    "racismo"
    ]
   },
   {
-   "titulo": "PL 6354/2026",
+   "titulo": "PL 6458/2026",
    "termos": [
-    "clt"
+    "violencia contra a mulher"
    ]
   },
   {
-   "titulo": "PL 6327/2026",
-   "termos": [
-    "trabalhador"
-   ]
-  },
-  {
-   "titulo": "PLP 351/2026",
+   "titulo": "PL 6434/2026",
    "termos": [
     "indigena"
    ]
   },
   {
-   "titulo": "PL 6280/2026",
+   "titulo": "PL 6426/2026",
    "termos": [
-    "trabalhador"
+    "indigena"
    ]
   },
   {
-   "titulo": "PDL 1369/2026",
+   "titulo": "PL 6425/2026",
    "termos": [
-    "8 de janeiro"
+    "indigena"
+   ]
+  },
+  {
+   "titulo": "PL 6424/2026",
+   "termos": [
+    "indigena"
    ]
   }
  ],
- "discursos": 0,
- "dolar": null,
- "selic": null
+ "discursos": 10,
+ "dolar": 5.7256,
+ "selic": 13.75
 }

@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-18T13:59:57.555752+00:00",
- "novas": 437,
+ "atualizado": "2026-12-18T15:41:43.360760+00:00",
+ "novas": 310,
  "buscas": [
   {
    "busca": "Política nacional",
    "ok": true,
-   "itens": 59,
-   "segundos": 0.5
+   "itens": 61,
+   "segundos": 0.4
   },
   {
    "busca": "Câmara dos Deputados",
@@ -18,13 +18,13 @@
    "busca": "Senado",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "STF",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.6
   },
   {
    "busca": "Governo federal",
@@ -35,20 +35,20 @@
   {
    "busca": "Ceará",
    "ok": true,
-   "itens": 49,
-   "segundos": 0.5
+   "itens": 50,
+   "segundos": 0.4
   },
   {
    "busca": "Fortaleza",
    "ok": true,
-   "itens": 61,
+   "itens": 58,
    "segundos": 0.4
   },
   {
    "busca": "Povos indígenas",
    "ok": true,
    "itens": 100,
-   "segundos": 0.7
+   "segundos": 0.4
   },
   {
    "busca": "Democracia",
@@ -60,7 +60,7 @@
    "busca": "Trabalho",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: g1",
@@ -78,7 +78,7 @@
    "busca": "Fonte: Estadão",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 1.0
   },
   {
    "busca": "Fonte: O Globo",
@@ -96,7 +96,7 @@
    "busca": "Fonte: Poder360",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Metrópoles",
@@ -108,7 +108,7 @@
    "busca": "Fonte: Agência Brasil",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Agência Câmara",
@@ -132,7 +132,7 @@
    "busca": "Fonte: Diário do Nordeste",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: CartaCapital",
@@ -150,29 +150,31 @@
    "busca": "Fonte: Revista Fórum",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.3
   },
   {
    "busca": "Fonte: Revista Oeste",
-   "ok": false,
-   "erro": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "itens": 100,
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Gazeta do Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Jovem Pan",
    "ok": true,
-   "itens": 92,
+   "itens": 96,
    "segundos": 0.4
   },
   {
    "busca": "Fonte: Aos Fatos",
-   "ok": false,
-   "erro": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "itens": 100,
+   "segundos": 0.3
   },
   {
    "busca": "Fonte: Projeto Comprova",
@@ -184,17 +186,19 @@
    "busca": "Feed: Agência Brasil",
    "ok": true,
    "itens": 10,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "Feed: Agência Câmara",
-   "ok": false,
-   "erro": "<urlopen error timed out>"
+   "ok": true,
+   "itens": 20,
+   "segundos": 1.2
   },
   {
    "busca": "Feed: Agência Senado",
-   "ok": false,
-   "erro": "<urlopen error timed out>"
+   "ok": true,
+   "itens": 15,
+   "segundos": 1.2
   }
  ]
 }
