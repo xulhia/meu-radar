@@ -1,63 +1,74 @@
 {
- "gerado": "2026-12-18T15:46:47.951561+00:00",
+ "gerado": "2026-12-19T15:01:05.973517+00:00",
  "temas_em_alta": [
   [
-   "Congresso",
-   426
-  ],
-  [
    "Governo federal",
-   340
+   272
   ],
   [
    "STF e Justiça",
-   316
+   218
   ],
   [
-   "Trabalho",
+   "Congresso",
    206
   ],
   [
+   "Trabalho",
+   158
+  ],
+  [
    "Democracia",
-   173
+   149
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Advogado de Bolsonaro diz que penas do 8 de janeiro foram exageradas"
+   "titulo": "8 de Janeiro, data escolhida por bolsonarista para se lançar ao Senado"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Após validação da Lei da Dosimetria, Moraes revisa penas de 37 condenados pelo 8 de janeiro"
+   "titulo": "8 de janeiro: confira o recálculo das penas dos condenados"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "CRF-CE e CFF Itinerante chegam a Barbalha no dia 8 de janeiro de 2027"
+   "titulo": "Alexandre de Moraes determina revisão de penas de 30 condenados pelos atos de 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Cage the Elephant lança “I Love You Anyway” em 8 de janeiro"
+   "titulo": "Alexandre de Moraes reduz pena de mais de 30 condenados por atos de 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Chamada Escolar 2027: resultado sai em 8 de janeiro"
+   "titulo": "Alexandre de Moraes reduz penas de condenados pelos atos de 8 de janeiro no STF"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Com base na Lei da Dosimetria, Alexandre de Moraes reduz pena de condenado do 8 de Janeiro"
+   "titulo": "Aprovados nas escolas militares de MT têm até 8 de janeiro para matrícula"
   }
  ],
  "prazos_7_dias": [],
- "votacoes_recentes": [
-  {
-   "proposicao": "",
-   "descricao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
-   "aprovacao": null,
-   "derrota_governo": false
-  }
- ],
+ "votacoes_recentes": [],
  "projetos_novos": [
+  {
+   "titulo": "PL 6473/2026",
+   "termos": [
+    "violencia contra a mulher"
+   ]
+  },
+  {
+   "titulo": "PL 6047/2026",
+   "termos": [
+    "ceara"
+   ]
+  },
+  {
+   "titulo": "PL 6470/2026",
+   "termos": [
+    "ceara"
+   ]
+  },
   {
    "titulo": "PL 6468/2026",
    "termos": [
@@ -75,27 +86,9 @@
    "termos": [
     "indigena"
    ]
-  },
-  {
-   "titulo": "PL 6426/2026",
-   "termos": [
-    "indigena"
-   ]
-  },
-  {
-   "titulo": "PL 6425/2026",
-   "termos": [
-    "indigena"
-   ]
-  },
-  {
-   "titulo": "PL 6424/2026",
-   "termos": [
-    "indigena"
-   ]
   }
  ],
- "discursos": 10,
- "dolar": 5.7256,
+ "discursos": 0,
+ "dolar": 5.6807,
  "selic": 13.75
 }
