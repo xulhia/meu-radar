@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-19T14:56:02.302868+00:00",
- "novas": 76,
+ "atualizado": "2026-12-19T22:17:48.066056+00:00",
+ "novas": 646,
  "buscas": [
   {
    "busca": "Política nacional",
    "ok": true,
-   "itens": 54,
+   "itens": 52,
    "segundos": 0.4
   },
   {
@@ -24,7 +24,7 @@
    "busca": "STF",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Governo federal",
@@ -35,20 +35,20 @@
   {
    "busca": "Ceará",
    "ok": true,
-   "itens": 57,
+   "itens": 56,
    "segundos": 0.4
   },
   {
    "busca": "Fortaleza",
    "ok": true,
-   "itens": 65,
+   "itens": 62,
    "segundos": 0.3
   },
   {
    "busca": "Povos indígenas",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Democracia",
@@ -60,7 +60,7 @@
    "busca": "Trabalho",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: g1",
@@ -72,7 +72,7 @@
    "busca": "Fonte: Folha de S.Paulo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Estadão",
@@ -90,7 +90,7 @@
    "busca": "Fonte: CNN Brasil",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Poder360",
@@ -101,8 +101,8 @@
   {
    "busca": "Fonte: Metrópoles",
    "ok": true,
-   "itens": 99,
-   "segundos": 0.4
+   "itens": 100,
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Agência Brasil",
@@ -126,7 +126,7 @@
    "busca": "Fonte: O Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Diário do Nordeste",
@@ -138,13 +138,13 @@
    "busca": "Fonte: CartaCapital",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Brasil de Fato",
    "ok": true,
-   "itens": 100,
-   "segundos": 0.3
+   "itens": 95,
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Revista Fórum",
@@ -167,14 +167,14 @@
   {
    "busca": "Fonte: Jovem Pan",
    "ok": true,
-   "itens": 87,
+   "itens": 80,
    "segundos": 0.3
   },
   {
    "busca": "Fonte: Aos Fatos",
    "ok": true,
-   "itens": 70,
-   "segundos": 0.3
+   "itens": 42,
+   "segundos": 0.2
   },
   {
    "busca": "Fonte: Projeto Comprova",
@@ -186,7 +186,7 @@
    "busca": "Feed: Agência Brasil",
    "ok": true,
    "itens": 10,
-   "segundos": 1.7
+   "segundos": 1.2
   },
   {
    "busca": "Feed: Agência Câmara",
@@ -198,7 +198,7 @@
    "busca": "Feed: Agência Senado",
    "ok": true,
    "itens": 15,
-   "segundos": 2.3
+   "segundos": 1.8
   }
  ]
 }
