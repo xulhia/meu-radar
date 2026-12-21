@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-20T22:32:59.221204+00:00",
- "novas": 999,
+ "atualizado": "2026-12-21T02:18:48.893066+00:00",
+ "novas": 314,
  "buscas": [
   {
    "busca": "Política nacional",
    "ok": true,
    "itens": 46,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Câmara dos Deputados",
@@ -17,7 +17,7 @@
   {
    "busca": "Senado",
    "ok": true,
-   "itens": 58,
+   "itens": 44,
    "segundos": 0.4
   },
   {
@@ -36,19 +36,19 @@
    "busca": "Ceará",
    "ok": true,
    "itens": 59,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Fortaleza",
    "ok": true,
-   "itens": 53,
-   "segundos": 0.3
+   "itens": 48,
+   "segundos": 0.4
   },
   {
    "busca": "Povos indígenas",
    "ok": true,
-   "itens": 91,
-   "segundos": 0.5
+   "itens": 87,
+   "segundos": 0.4
   },
   {
    "busca": "Democracia",
@@ -60,7 +60,7 @@
    "busca": "Trabalho",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: g1",
@@ -126,7 +126,7 @@
    "busca": "Fonte: O Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Diário do Nordeste",
@@ -143,14 +143,14 @@
   {
    "busca": "Fonte: Brasil de Fato",
    "ok": true,
-   "itens": 37,
+   "itens": 24,
    "segundos": 0.3
   },
   {
    "busca": "Fonte: Revista Fórum",
    "ok": true,
-   "itens": 97,
-   "segundos": 0.4
+   "itens": 93,
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Revista Oeste",
@@ -162,19 +162,19 @@
    "busca": "Fonte: Gazeta do Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Jovem Pan",
    "ok": true,
-   "itens": 78,
+   "itens": 67,
    "segundos": 0.3
   },
   {
    "busca": "Fonte: Aos Fatos",
    "ok": true,
-   "itens": 4,
-   "segundos": 0.2
+   "itens": 2,
+   "segundos": 0.3
   },
   {
    "busca": "Fonte: Projeto Comprova",
@@ -186,17 +186,19 @@
    "busca": "Feed: Agência Brasil",
    "ok": true,
    "itens": 10,
-   "segundos": 0.6
+   "segundos": 0.7
   },
   {
    "busca": "Feed: Agência Câmara",
-   "ok": false,
-   "erro": "<urlopen error timed out>"
+   "ok": true,
+   "itens": 20,
+   "segundos": 1.5
   },
   {
    "busca": "Feed: Agência Senado",
-   "ok": false,
-   "erro": "<urlopen error timed out>"
+   "ok": true,
+   "itens": 15,
+   "segundos": 1.7
   }
  ]
 }
