@@ -1,51 +1,51 @@
 {
- "gerado": "2026-12-19T15:01:05.973517+00:00",
+ "gerado": "2026-12-21T18:53:43.787106+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   272
-  ],
-  [
-   "STF e Justiça",
-   218
+   326
   ],
   [
    "Congresso",
-   206
+   281
   ],
   [
-   "Trabalho",
-   158
+   "STF e Justiça",
+   176
   ],
   [
    "Democracia",
-   149
+   125
+  ],
+  [
+   "Trabalho",
+   121
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "8 de Janeiro, data escolhida por bolsonarista para se lançar ao Senado"
+   "titulo": "A partir de 8 de janeiro, sacola do Ponto de Safra passa a custar R$ 4 e aumenta peso dos alimentos"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "8 de janeiro: confira o recálculo das penas dos condenados"
+   "titulo": "Alexandre de Moraes define a nova pena do homem que quebrou relógio histórico no 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Alexandre de Moraes determina revisão de penas de 30 condenados pelos atos de 8 de janeiro"
+   "titulo": "Alexandre de Moraes reduz penas de mais 27 condenados pelo 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Alexandre de Moraes reduz pena de mais de 30 condenados por atos de 8 de janeiro"
+   "titulo": "BBB 27: divulgação dos participantes começa em 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Alexandre de Moraes reduz penas de condenados pelos atos de 8 de janeiro no STF"
+   "titulo": "BBB27: Big Day acontece em 8 de janeiro com a lista do BBB27"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Aprovados nas escolas militares de MT têm até 8 de janeiro para matrícula"
+   "titulo": "Bolsonaro e membros do 8 de janeiro devem ficar de fora de indulto natalino de Lula"
   }
  ],
  "prazos_7_dias": [],
@@ -89,6 +89,6 @@
   }
  ],
  "discursos": 0,
- "dolar": 5.6807,
+ "dolar": 5.6759,
  "selic": 13.75
 }
