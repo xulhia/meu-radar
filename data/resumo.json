@@ -1,94 +1,95 @@
 {
- "gerado": "2026-12-21T18:53:43.787106+00:00",
+ "gerado": "2026-12-24T16:22:45.170570+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   326
+   512
+  ],
+  [
+   "Trabalho",
+   191
   ],
   [
    "Congresso",
-   281
-  ],
-  [
-   "STF e Justiça",
    176
   ],
   [
    "Democracia",
-   125
+   168
   ],
   [
-   "Trabalho",
-   121
+   "STF e Justiça",
+   155
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "A partir de 8 de janeiro, sacola do Ponto de Safra passa a custar R$ 4 e aumenta peso dos alimentos"
+   "titulo": "8 de janeiro: confira recálculo das penas"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Alexandre de Moraes define a nova pena do homem que quebrou relógio histórico no 8 de janeiro"
+   "titulo": "Ameaças às vésperas da posse de Lula reabrem o alerta do 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Alexandre de Moraes reduz penas de mais 27 condenados pelo 8 de janeiro"
+   "titulo": "Bittar critica indulto de Natal que deixou Bolsonaro e condenados do 8 de janeiro fora do benefício"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "BBB 27: divulgação dos participantes começa em 8 de janeiro"
+   "titulo": "Bolsonaro e condenados pelos atos de 8 de janeiro ficam excluídos do indulto de Natal"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "BBB27: Big Day acontece em 8 de janeiro com a lista do BBB27"
+   "titulo": "Campanha de Natal para famílias do 8 de janeiro recebe cartas de gratidão e novos pedidos de ajuda"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Bolsonaro e membros do 8 de janeiro devem ficar de fora de indulto natalino de Lula"
+   "titulo": "DECRETO DO INDULTO DE NATAL EXCLUI CONDENADOS PELOS ATOS DE 8 DE JANEIRO E ESTABELECE CRITÉRIOS PARA BENEFÍCIO"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [],
  "projetos_novos": [
   {
-   "titulo": "PL 6473/2026",
+   "titulo": "PL 6936/2026",
    "termos": [
     "violencia contra a mulher"
    ]
   },
   {
-   "titulo": "PL 6047/2026",
-   "termos": [
-    "ceara"
-   ]
-  },
-  {
-   "titulo": "PL 6470/2026",
-   "termos": [
-    "ceara"
-   ]
-  },
-  {
-   "titulo": "PL 6468/2026",
-   "termos": [
-    "racismo"
-   ]
-  },
-  {
-   "titulo": "PL 6458/2026",
-   "termos": [
-    "violencia contra a mulher"
-   ]
-  },
-  {
-   "titulo": "PL 6434/2026",
+   "titulo": "PL 6923/2026",
    "termos": [
     "indigena"
    ]
+  },
+  {
+   "titulo": "PL 6913/2026",
+   "termos": [
+    "indigena"
+   ]
+  },
+  {
+   "titulo": "PL 6904/2026",
+   "termos": [
+    "clt"
+   ]
+  },
+  {
+   "titulo": "PL 6893/2026",
+   "termos": [
+    "discriminacao"
+   ]
+  },
+  {
+   "titulo": "PL 6883/2026",
+   "termos": [
+    "quilombol",
+    "racismo"
+   ]
   }
  ],
- "discursos": 0,
- "dolar": 5.6759,
+ "discursos": 1,
+ "dolar": 5.6779,
  "selic": 13.75
 }
