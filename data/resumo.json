@@ -1,51 +1,51 @@
 {
- "gerado": "2026-12-24T16:22:45.170570+00:00",
+ "gerado": "2026-12-25T16:29:30.332516+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   512
-  ],
-  [
-   "Trabalho",
-   191
-  ],
-  [
-   "Congresso",
-   176
-  ],
-  [
-   "Democracia",
    168
   ],
   [
    "STF e Justiça",
-   155
+   125
+  ],
+  [
+   "Trabalho",
+   105
+  ],
+  [
+   "Congresso",
+   95
+  ],
+  [
+   "Democracia",
+   89
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "8 de janeiro: confira recálculo das penas"
+   "titulo": "Alexandre de Moraes reduz penas de 57 condenados pelos atos de 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Ameaças às vésperas da posse de Lula reabrem o alerta do 8 de Janeiro"
+   "titulo": "Alexandre de Moraes reduz penas de mais 57 condenados pelo 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Bittar critica indulto de Natal que deixou Bolsonaro e condenados do 8 de janeiro fora do benefício"
+   "titulo": "Alexandre de Moraes reduz penas de mais 57 condenados pelo 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Bolsonaro e condenados pelos atos de 8 de janeiro ficam excluídos do indulto de Natal"
+   "titulo": "Anistia do 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Campanha de Natal para famílias do 8 de janeiro recebe cartas de gratidão e novos pedidos de ajuda"
+   "titulo": "Atualização: Moraes reduz penas de mais 57 condenados do 8 de janeiro e chega a 337 revisões"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "DECRETO DO INDULTO DE NATAL EXCLUI CONDENADOS PELOS ATOS DE 8 DE JANEIRO E ESTABELECE CRITÉRIOS PARA BENEFÍCIO"
+   "titulo": "Decreto do indulto de Natal exclui condenados pelo 8 de Janeiro e pela trama golpista, como Bolsonaro"
   }
  ],
  "prazos_7_dias": [],
@@ -89,7 +89,7 @@
    ]
   }
  ],
- "discursos": 1,
+ "discursos": 0,
  "dolar": 5.6779,
  "selic": 13.75
 }
