@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-27T22:27:08.020597+00:00",
- "novas": 460,
+ "atualizado": "2026-12-28T02:55:14.073347+00:00",
+ "novas": 313,
  "buscas": [
   {
    "busca": "Política nacional",
    "ok": true,
-   "itens": 54,
-   "segundos": 0.5
+   "itens": 56,
+   "segundos": 0.4
   },
   {
    "busca": "Câmara dos Deputados",
@@ -17,8 +17,8 @@
   {
    "busca": "Senado",
    "ok": true,
-   "itens": 54,
-   "segundos": 0.4
+   "itens": 53,
+   "segundos": 0.3
   },
   {
    "busca": "STF",
@@ -30,19 +30,19 @@
    "busca": "Governo federal",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Ceará",
    "ok": true,
-   "itens": 63,
+   "itens": 65,
    "segundos": 0.5
   },
   {
    "busca": "Fortaleza",
    "ok": true,
    "itens": 58,
-   "segundos": 0.4
+   "segundos": 0.3
   },
   {
    "busca": "Povos indígenas",
@@ -54,25 +54,25 @@
    "busca": "Democracia",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Trabalho",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.6
   },
   {
    "busca": "Fonte: g1",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 1.4
   },
   {
    "busca": "Fonte: Folha de S.Paulo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Estadão",
@@ -84,13 +84,13 @@
    "busca": "Fonte: O Globo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: CNN Brasil",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Poder360",
@@ -107,26 +107,26 @@
   {
    "busca": "Fonte: Agência Brasil",
    "ok": true,
-   "itens": 58,
+   "itens": 54,
    "segundos": 0.3
   },
   {
    "busca": "Fonte: Agência Câmara",
    "ok": true,
-   "itens": 49,
+   "itens": 57,
    "segundos": 0.3
   },
   {
    "busca": "Fonte: Agência Senado",
    "ok": true,
-   "itens": 91,
+   "itens": 100,
    "segundos": 0.3
   },
   {
    "busca": "Fonte: O Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Diário do Nordeste",
@@ -138,25 +138,25 @@
    "busca": "Fonte: CartaCapital",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.3
   },
   {
    "busca": "Fonte: Brasil de Fato",
    "ok": true,
    "itens": 28,
-   "segundos": 0.3
+   "segundos": 0.2
   },
   {
    "busca": "Fonte: Revista Fórum",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.3
   },
   {
    "busca": "Fonte: Revista Oeste",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.3
   },
   {
    "busca": "Fonte: Gazeta do Povo",
@@ -167,13 +167,13 @@
   {
    "busca": "Fonte: Jovem Pan",
    "ok": true,
-   "itens": 46,
+   "itens": 47,
    "segundos": 0.3
   },
   {
    "busca": "Fonte: Aos Fatos",
    "ok": true,
-   "itens": 0,
+   "itens": 1,
    "segundos": 0.2
   },
   {
@@ -186,19 +186,19 @@
    "busca": "Feed: Agência Brasil",
    "ok": true,
    "itens": 10,
-   "segundos": 0.5
+   "segundos": 0.6
   },
   {
    "busca": "Feed: Agência Câmara",
    "ok": true,
    "itens": 20,
-   "segundos": 1.1
+   "segundos": 1.4
   },
   {
    "busca": "Feed: Agência Senado",
    "ok": true,
    "itens": 15,
-   "segundos": 1.2
+   "segundos": 2.1
   }
  ]
 }
