@@ -1,51 +1,51 @@
 {
- "gerado": "2026-12-27T16:02:59.846316+00:00",
+ "gerado": "2026-12-28T20:02:32.429342+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   403
-  ],
-  [
-   "STF e Justiça",
-   139
+   313
   ],
   [
    "Congresso",
-   136
+   152
   ],
   [
-   "Democracia",
-   65
+   "STF e Justiça",
+   141
+  ],
+  [
+   "Trabalho",
+   122
   ],
   [
    "Ceará",
-   60
+   114
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Agentes Palmarinos: 42 bolsas na Bahia até 8 de janeiro"
+   "titulo": "8 cursos gratuitos da USP somam 1.370 vagas, com sorteio e inscrição até 8 de janeiro de 2027"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "CNH vencida: prazo extra acaba em 8 de janeiro"
+   "titulo": "Ataques de 8 de janeiro: STF reduz penas de mais 47 condenados e número de revisões chega a 384"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Estudantes da rede estadual têm até 8 de janeiro para se inscrever no curso gratuito de espanhol do Celem"
+   "titulo": "Franca abre vagas para residência médica; inscrições vão até 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Inscrições do Mais Médicos são prorrogadas até 8 de janeiro; Cruzeiro do Sul está entre os municípios com vagas no Acre"
+   "titulo": "Inscrições prorrogadas até 8 de janeiro: com vagas em Patos de Minas, ‘Trilhas de Futuro’ oferece 130 cursos gratuitos"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Mais Médicos prorroga inscrições até 8 de janeiro com cadastro de reserva para Cruzeiro do Sul e outras 3"
+   "titulo": "Moraes reduz pena de homem que sentou em sua cadeira e de mais 46 condenados por atos golpistas de 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Na UEL, prazo para pré-matrícula dos classificados em 1ª chamada termina dia 8 de janeiro"
+   "titulo": "Moraes reduz pena de mais 47 condenados em atos do 8 de Janeiro; total de beneficiados chega a 384"
   }
  ],
  "prazos_7_dias": [],
@@ -90,6 +90,6 @@
   }
  ],
  "discursos": 0,
- "dolar": 5.6779,
+ "dolar": 5.6691,
  "selic": 13.75
 }
