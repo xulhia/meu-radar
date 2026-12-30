@@ -1,95 +1,57 @@
 {
- "gerado": "2026-12-29T17:07:57.600115+00:00",
+ "gerado": "2026-12-30T16:59:33.905295+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   321
+   362
   ],
   [
    "Congresso",
-   227
-  ],
-  [
-   "Democracia",
-   167
-  ],
-  [
-   "Trabalho",
-   153
+   134
   ],
   [
    "STF e Justiça",
-   131
+   133
+  ],
+  [
+   "Trabalho",
+   122
+  ],
+  [
+   "Democracia",
+   113
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "Alexandre de Moraes reduz pena de mais 47 condenados pelo 8 de janeiro"
+   "titulo": "'Defenderei a anistia', promete Contar após redução de pena de condenados pelo 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Assinada horas antes da ceia de Natal, uma decisão do Supremo Tribunal Federal cortou quase um terço da pena do ex-policial militar reformado de Rondônia William Ferreira da Silva, condenado pelos atos golpistas de 8 de janeiro de 2023, em Brasília, e"
+   "titulo": "Aprovados no Vestibular 2027 da UEL têm até 8 de janeiro para fazer pré-matrícula"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Atos de 8 de janeiro: Moraes confirma redução das penas de mais 47 condenados"
+   "titulo": "Candidatos da PMAL poderão consultar locais de prova a partir de 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "BBB 27: Confira as 5 cidades que vão receber as Casas de Vidro a partir de 8 de janeiro"
+   "titulo": "Concurso TCE AC: locais de prova disponíveis a partir de 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Boletim UOL em 8: Cuba sofre ataque em meio a sufoco econômico, e redução das penas do 8 de Janeiro"
+   "titulo": "Concurso Vitória de Santo Antão-PE: prazo do Termo de Referência aponta publicação do edital até 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Bushiroad New Year Presentation 2027 será transmitida em 8 de janeiro em 3 idiomas"
+   "titulo": "Exposição de Fausto Furlan é prorrogada até 8 de janeiro – CGNotícias"
   }
  ],
  "prazos_7_dias": [],
  "votacoes_recentes": [],
- "projetos_novos": [
-  {
-   "titulo": "PL 6936/2026",
-   "termos": [
-    "violencia contra a mulher"
-   ]
-  },
-  {
-   "titulo": "PL 6923/2026",
-   "termos": [
-    "indigena"
-   ]
-  },
-  {
-   "titulo": "PL 6913/2026",
-   "termos": [
-    "indigena"
-   ]
-  },
-  {
-   "titulo": "PL 6904/2026",
-   "termos": [
-    "clt"
-   ]
-  },
-  {
-   "titulo": "PL 6893/2026",
-   "termos": [
-    "discriminacao"
-   ]
-  },
-  {
-   "titulo": "PL 6883/2026",
-   "termos": [
-    "quilombol",
-    "racismo"
-   ]
-  }
- ],
+ "projetos_novos": [],
  "discursos": 0,
- "dolar": 5.6691,
+ "dolar": 5.6768,
  "selic": 13.75
 }
