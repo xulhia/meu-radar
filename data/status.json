@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-31T17:04:45.246165+00:00",
- "novas": 254,
+ "atualizado": "2026-12-31T21:56:30.002435+00:00",
+ "novas": 453,
  "buscas": [
   {
    "busca": "Política nacional",
    "ok": true,
-   "itens": 60,
+   "itens": 57,
    "segundos": 0.4
   },
   {
@@ -35,19 +35,20 @@
   {
    "busca": "Ceará",
    "ok": true,
-   "itens": 58,
+   "itens": 62,
    "segundos": 0.4
   },
   {
    "busca": "Fortaleza",
    "ok": true,
    "itens": 58,
-   "segundos": 0.3
+   "segundos": 0.4
   },
   {
    "busca": "Povos indígenas",
-   "ok": false,
-   "erro": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "itens": 100,
+   "segundos": 0.4
   },
   {
    "busca": "Democracia",
@@ -65,19 +66,19 @@
    "busca": "Fonte: g1",
    "ok": true,
    "itens": 100,
-   "segundos": 0.6
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Folha de S.Paulo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Estadão",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: O Globo",
@@ -89,7 +90,7 @@
    "busca": "Fonte: CNN Brasil",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Poder360",
@@ -119,13 +120,13 @@
    "busca": "Fonte: Agência Senado",
    "ok": true,
    "itens": 100,
-   "segundos": 0.3
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: O Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   {
    "busca": "Fonte: Diário do Nordeste",
@@ -142,7 +143,7 @@
   {
    "busca": "Fonte: Brasil de Fato",
    "ok": true,
-   "itens": 83,
+   "itens": 70,
    "segundos": 0.3
   },
   {
@@ -155,19 +156,19 @@
    "busca": "Fonte: Revista Oeste",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Gazeta do Povo",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Jovem Pan",
    "ok": true,
    "itens": 100,
-   "segundos": 0.5
+   "segundos": 0.4
   },
   {
    "busca": "Fonte: Aos Fatos",
@@ -185,7 +186,7 @@
    "busca": "Feed: Agência Brasil",
    "ok": true,
    "itens": 10,
-   "segundos": 0.5
+   "segundos": 1.2
   },
   {
    "busca": "Feed: Agência Câmara",
@@ -197,7 +198,7 @@
    "busca": "Feed: Agência Senado",
    "ok": true,
    "itens": 15,
-   "segundos": 2.3
+   "segundos": 1.6
   }
  ]
 }
