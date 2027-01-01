@@ -1,51 +1,51 @@
 {
- "gerado": "2026-12-31T17:09:23.370227+00:00",
+ "gerado": "2027-01-01T17:18:31.407291+00:00",
  "temas_em_alta": [
   [
    "Governo federal",
-   515
+   180
   ],
   [
-   "Democracia",
-   224
-  ],
-  [
-   "Congresso",
-   174
+   "Trabalho",
+   158
   ],
   [
    "STF e Justiça",
-   162
+   112
   ],
   [
-   "Ceará",
-   114
+   "Congresso",
+   94
+  ],
+  [
+   "Democracia",
+   77
   ]
  ],
  "alertas_noticias": [
   {
    "palavra": "8 de janeiro",
-   "titulo": "8 de janeiro: Moraes conclui revisão de penas em 455 ações penais no STF"
+   "titulo": "Após falha administrativa, Celina Leão formaliza expulsão de cinco coronéis da PMDF condenados pelo 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Alexandre de Moraes reduz pena de oficiais da PMDF por 8 de janeiro"
+   "titulo": "Celina Leão oficializa perda do cargo de cinco coronéis da PMDF condenados pelo 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Alexandre de Moraes reduz penas de policiais militares condenados pelos atos de 8 de janeiro"
+   "titulo": "Celina desliga cinco ex-integrantes da cúpula da PMDF condenados por omissão no 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Aparecida realiza primeira edição do Cata-Treco de 2027 entre os dias 4 e 8 de janeiro"
+   "titulo": "Celina exclui coronéis da PMDF condenados pelo 8 de janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Barueri oferece vagas de emprego entre 4 e 8 de janeiro"
+   "titulo": "Celina formaliza perda de cargo de cinco coronéis da antiga cúpula da PMDF condenados pelo 8 de Janeiro"
   },
   {
    "palavra": "8 de janeiro",
-   "titulo": "Consumidores de Caraguatatuba recebem atendimento do Procon Móvel SP de 4 a 8 de janeiro"
+   "titulo": "Com bancada recorde, PL mira anistia do 8 de Janeiro e o STF"
   }
  ],
  "prazos_7_dias": [],
